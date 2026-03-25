@@ -1,0 +1,209 @@
+@import url("https://fonts.googleapis.com/css2?family=Orbitron:wght@400..900&display=swap");
+
+:root {
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+}
+
+body {
+    margin: 0;
+    padding: 0;
+    background-color: rgb(252, 219, 87);
+}
+
+header,
+footer,
+nav div,
+section {
+    max-width: 992px;
+    margin: 0 auto;
+}
+
+header {
+    height: 6rem;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: flex-start;
+}
+
+header div {
+    float: left;
+}
+
+header .logo {
+    background-color: yellow);
+    width: 10rem;
+    height: 100%;
+    align-items: center;
+    display: flex;
+}
+
+header .logo img {
+    max-width: 75%;
+    max-height: 100%;
+    margin: 0 auto;
+}
+
+header .banner {
+    flex-grow: 1;
+    background-color: white;
+    background-image: url("images/EPbandeira.jpg");
+    background-position: center center;
+    background-size: cover;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+header .banner h4 {
+    background-color: rgba(255, 255, 0, 0.511);
+    display: inline-block;
+    padding: 0.5rem 1rem;
+    font-size: 1.5rem;
+    text-transform: uppercase;
+    border-radius: 0 0.5rem 0 0.5rem;
+    transition: 1s;
+    filter: drop-shadow(5px 5px 5px black);
+}
+
+header .banner h4:hover {
+    transform: scale(1.4) rotate(5deg);
+    transition: 1s;
+}
+
+footer {
+    background-color: rgb(49, 49, 243);
+}
+
+nav {
+    background-color: rgb(130, 163, 255);
+}
+
+nav ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    display: flex;
+    justify-content: start;
+    align-items: center;
+    height: 2.5rem;
+}
+
+nav ul li {
+    padding: 0.5rem 1rem;
+    text-decoration: none;
+    color: white;
+}
+
+nav ul li a:hover {
+    background-color: rgba(250, 235, 215, 0.545);
+    transition: 0.5s;
+}
+
+section {
+    margin-bottom: 2rem;
+}
+
+section#slider {
+    line-height: 0;
+}
+
+section#slider img {
+    width: 100%;
+}
+
+section .titulo h4 {
+    background-color: rgb(130, 163, 255);
+    padding: 0.5rem 1rem;
+    text-align: center;
+    font-family: 'Orbitron', sans-serif;
+    font-size: 2rem;
+    transition: 0.5s;
+    margin: 0 0 1rem 0;
+}
+
+section:hover .titulo h4 {
+    background-color: rgb(44, 96, 255);
+    transition: 0.5s;
+    color: white;
+    padding-right: 5rem;
+}
+
+section .conteudo {
+    display: flex;
+    gap: 1rem;
+}
+
+section .conteudo .imagem {
+    max-width: 250px;
+    display: flex;
+    justify-content: center;
+    align-items: start;
+    flex: 1;
+}
+
+section .conteudo .imagem img {
+    max-width: 100%;
+    height: auto;
+}
+
+section .conteudo .texto {
+    background-color: antiquewhite;
+    flex: 1;
+    align-items: start;
+}
+
+p {
+    text-align: justify;
+    line-height: 1.5rem;
+    margin: 1rem;
+}
+
+footer {
+    display: flex;
+    background-color: rgb(44, 96, 255);
+}
+
+footer>div {
+    display: flex;
+    align-items: center;
+}
+
+footer .redes {
+    flex-grow: 1;
+    justify-content: end;
+}
+
+footer .redes ul {
+    margin: 0;
+    padding: 0;
+    list-style-type: none;
+    display: flex;
+    align-items: center;
+    height: 3rem;
+}
+
+footer .redes ul li a {
+    padding: 0.5rem;
+    text-decoration: none;
+    color: white;
+    font-size: 1.5rem;
+}
+
+footer .redes ul li a:hover {
+    color: white;
+    transition: 0.5s;
+}
+
+footer .redes ul li a img {
+    width: 20px;
+    height: 20px;
+}
+
+footer .copy {
+    margin: 0;
+    padding: 0;
+    justify-content: left;
+    color: white;
+    flex-grow: 1;
+}

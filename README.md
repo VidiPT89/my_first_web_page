@@ -34,7 +34,6 @@ learning structured front-end development:
 
 ## Context
 
-Built as part of my **Web Development (Front-End)** module at **CESAE Digital**.  
 Second project. First time using semantic layout intentionally.
 
 ---
